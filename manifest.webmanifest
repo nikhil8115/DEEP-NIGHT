@@ -1,0 +1,10 @@
+{
+  "name": "Crescent Hollow: Shadow of the Pines",
+  "short_name": "Crescent Hollow",
+  "description": "2D twilight horror forest adventure game — fix lamps, solve rune puzzles, outrun the Shadow, and light the Great Beacon.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#040611",
+  "theme_color": "#040611"
+}
